@@ -1,4 +1,4 @@
-#!/bin/sh -f
+#!/sw/bash/bin/bash -f
 #
 # Copyright (c) 2013 SUSE
 #
