@@ -533,10 +533,7 @@ fi
 # udev v190 introduced the btrfs builtin and a udev rule to use it.
 # Our udev rule gives us the friendly dm names but isn't required (or valid)
 # on earlier releases.
-UDEVDIR=
-if ${PKG_CONFIG} udev --atleast-version 190; then
-	UDEVDIR="$(${PKG_CONFIG} udev --variable=udevdir)"
-fi
+UDEVDIR='${prefix}/lib/udev'
 AC_SUBST(UDEVDIR)
 
 dnl call PKG_INSTALLDIR from pkg.m4 to set pkgconfigdir
